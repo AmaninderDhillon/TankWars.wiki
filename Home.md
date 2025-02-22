@@ -1,7 +1,7 @@
 # Welcome to the TankWars wiki!
 ## Source Control for TankWars Project
 ### Version Control System: Git
-We are using Git for version control, hosted on GitHub, to manage and track the development of the TankWars project.
+I am using Git for version control, hosted on GitHub, to manage and track the development of the TankWars project.
 
 ### Top 3 Reasons for Choosing Git:
 Distributed System: Git is a distributed version control system, meaning each developer has a full copy of the repository, allowing them to work offline. Changes can be made locally and then pushed to the central repository later, ensuring flexibility and minimizing the impact of network issues.
